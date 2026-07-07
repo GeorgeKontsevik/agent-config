@@ -13,10 +13,6 @@ flowchart LR
     REPOS --> SAME[consistent agent behavior]
 ```
 
-## Main Image
-
-![Shared agent-file distribution](docs/readme_project_map.svg)
-
 ## Run
 
 Entrypoint: `scripts/apply_repo_standard.py`
@@ -31,7 +27,7 @@ Agent: change shared rules here first, then reinstall/sync into target repos ins
 
 ## Publication
 
-No publication; infrastructure repo for the dissertation workspace.
+No publication; infrastructure repo for the dissertation workspace. No saved experiment result belongs in this repo.
 
 ## Next Steps / Heuristics
 
