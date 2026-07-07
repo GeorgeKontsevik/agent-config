@@ -1,12 +1,38 @@
-# Agent Config
+# agent-config
 
-Shared agent instructions for the dissertation project repositories.
+Single shared source for agent instructions and repository cookie-cutter files.
 
-Use `scripts/install_agent_config.py` from the super-project root to install
-`AGENTS.md` into the root repository and each initialized submodule as a symlink
-to this repository's canonical `AGENTS.md`.
+## Scheme
 
-Project-specific notes should live in normal project documentation unless they
-must apply to every agent invocation. If a project needs temporary local notes,
-keep them outside `AGENTS.md` and link them from the shared guide only after they
-are stable across projects.
+```mermaid
+flowchart LR
+    A[Inputs] --> B[Run: scripts/apply_repo_standard.py]
+    B --> C[Checked outputs]
+    C --> D[Paper / thesis use]
+```
+
+## Main Result
+
+![Main result](docs/readme_result.svg)
+
+## Run
+
+Entrypoint: `scripts/apply_repo_standard.py`
+
+Human:
+
+```bash
+python3 scripts/apply_repo_standard.py --dry-run
+```
+
+Agent:
+
+Edit templates once, apply from the super-project root, then verify dry-run is empty.
+
+## Publication
+
+Not applicable.
+
+## Next Steps / Heuristics
+
+Keep AGENTS.md shared; avoid per-repo instruction forks unless promoted back here.
