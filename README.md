@@ -1,5 +1,7 @@
 # agent-config
 
+[![OSA-improved](https://img.shields.io/badge/improved%20by-OSA-yellow)](https://github.com/aimclub/OSA)
+
 Shared agent rules and repo-standard templates. This is the single source for `AGENTS.md`, cookie-cutter support files, and install/sync scripts used by the dissertation submodules.
 
 ## System Map
@@ -32,3 +34,4 @@ No publication; infrastructure repo for the dissertation workspace. No saved exp
 ## Next Steps / Heuristics
 
 Heuristic: one canonical agent rule set, many installed links/copies. Keep templates boring and avoid project-specific policy here unless it applies everywhere.
+
