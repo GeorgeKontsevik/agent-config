@@ -1,19 +1,21 @@
 # agent-config
 
-Single shared source for agent instructions and repository cookie-cutter files.
+Shared agent rules and repo-standard templates. This is the single source for `AGENTS.md`, cookie-cutter support files, and install/sync scripts used by the dissertation submodules.
 
-## Scheme
+## System Map
 
 ```mermaid
 flowchart LR
-    A[Inputs] --> B[Run: scripts/apply_repo_standard.py]
-    B --> C[Checked outputs]
-    C --> D[Paper / thesis use]
+    RULES[AGENTS.md] --> INSTALL[scripts/install_agent_config.py]
+    TPL[templates/] --> STANDARD[scripts/apply_repo_standard.py]
+    INSTALL --> REPOS[project repos]
+    STANDARD --> REPOS
+    REPOS --> SAME[consistent agent behavior]
 ```
 
-## Main Result
+## Main Image
 
-![Main result](docs/readme_result.svg)
+![Shared agent-file distribution](docs/readme_project_map.svg)
 
 ## Run
 
@@ -22,17 +24,15 @@ Entrypoint: `scripts/apply_repo_standard.py`
 Human:
 
 ```bash
-python3 scripts/apply_repo_standard.py --dry-run
+uv run python scripts/apply_repo_standard.py /path/to/repo
 ```
 
-Agent:
-
-Edit templates once, apply from the super-project root, then verify dry-run is empty.
+Agent: change shared rules here first, then reinstall/sync into target repos instead of editing duplicated agent files.
 
 ## Publication
 
-Not applicable.
+No publication; infrastructure repo for the dissertation workspace.
 
 ## Next Steps / Heuristics
 
-Keep AGENTS.md shared; avoid per-repo instruction forks unless promoted back here.
+Heuristic: one canonical agent rule set, many installed links/copies. Keep templates boring and avoid project-specific policy here unless it applies everywhere.
